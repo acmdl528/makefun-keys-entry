@@ -28,4 +28,4 @@ MIT — see `LICENSE`.
 ![rank](https://make.fun/badge/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01/acmdl528/makefun-keys-entry/rank.svg)
 ![reward](https://make.fun/badge/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01/acmdl528/makefun-keys-entry/reward.svg)
 
-Bounty: https://make.fun/bounty/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01
+Bounty: [Your Keys Locked Themselves Inside](https://make.fun/bounty/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01)
