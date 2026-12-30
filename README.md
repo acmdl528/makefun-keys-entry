@@ -23,3 +23,9 @@ No dependencies, no network access. The program asserts the entry is
 ## License
 
 MIT — see `LICENSE`.
+
+![make.fun badge](https://make.fun/badge/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01.svg)
+![rank](https://make.fun/badge/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01/acmdl528/makefun-keys-entry/rank.svg)
+![reward](https://make.fun/badge/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01/acmdl528/makefun-keys-entry/reward.svg)
+
+Bounty: https://make.fun/bounty/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01
