@@ -6,8 +6,14 @@ SENTENCE = (
 )
 
 def main():
-    out_dir = "/output" if os.path.isdir("/output") or os.access("/", os.W_OK) else "output"
-    os.makedirs(out_dir, exist_ok=True)
+    assert 1 <= len(SENTENCE) <= 200, "entry must be 1-200 characters"
+    assert SENTENCE.count(".") == 1 and SENTENCE.endswith("."), "exactly one sentence"
+    out_dir = "/output"
+    try:
+        os.makedirs(out_dir, exist_ok=True)
+    except OSError:
+        out_dir = "output"
+        os.makedirs(out_dir, exist_ok=True)
     with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
         f.write(SENTENCE)
 
